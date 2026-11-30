@@ -142,7 +142,6 @@
       "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-RalipMunicipalBarueri-T651-JdMutinga-EngenhoNovo-d13b299601c8",
       "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-RalipMunicipalBarueri-T652-EngenhoNovoTamboreP-3e026f6d802a",
       "https://linhas.cittamobi.com.br/maps/transporte_publico-Barueri-BenficaMunicipal-Barueri-A160-ValedosolviaZelia.-780d4a6f29fe.webp",
-      "https://linhas.cittamobi.com.br/linhas/estado/sao-paulo/barueri?page=3",
       "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-RalipMunicipalBarueri-A174-Jd.California-7b2365a94556",
       "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-RalipMunicipalBarueri-A174-Jd.CaliforniaviaEstradadasRosas-b04bc93b99c7",
       "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-A212-JardimGabriela-7d52f78af714",
@@ -181,7 +180,7 @@
       "https://bburbano.com.br/barueri/",
       "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T242-TerminalBarueri-b3d8ce2db46e"
     ],
-    "observedAt": "2026-11-14",
+    "observedAt": "2026-11-30",
     "notes": [
       "Itinerários e nomes de paradas foram transcritos da página pública do Cittamobi.",
       "A ordem das paradas segue a ordem publicada pela fonte.",
@@ -224,20 +223,22 @@
       "2026-11-23 classification discrepancy: A267 appears under the Cittamobi label Benfica Municipal - Barueri but is absent from the current BB operator index and Prefeitura terminal tables; it remains an unverified candidate and is not included in this route catalog.",
       "2026-11-23: A212 Jardim Gabriela (49 ordered stops) transcribed from the current individual Cittamobi page; timetable table dated 2026-11-19 contains '-' for all days, so no operating hours or headways were added. Coordinates remain unverified.",
       "2026-11-23: cross-checked Benfica/BBTT's official Barueri municipal line index. It lists A212 as Terminal Barueri / Jardim Gabriela, corroborating the municipal operator classification and the two separately published A212 directions. The operator index is a line inventory, not a stop-by-stop itinerary source.",
-      "2026-11-23 targeted audit: refreshed T154, T256, T131 and T412 timetable observations from individual Cittamobi pages/search summaries dated 2026-11-21. Reconciled T242 Terminal Barueri's ordered stop list against its individual page (39 stops; duplicate Estrada Municipal Antônio João stop retained) and recorded its 2026-11-21 timetable. No new direction IDs were found in this audit; these routes already existed."
+      "2026-11-23 targeted audit: refreshed T154, T256, T131 and T412 timetable observations from individual Cittamobi pages/search summaries dated 2026-11-21. Reconciled T242 Terminal Barueri's ordered stop list against its individual page (39 stops; duplicate Estrada Municipal Antônio João stop retained) and recorded its 2026-11-21 timetable. No new direction IDs were found in this audit; these routes already existed.",
+      "2026-11-30: added T245 Vale do Sol / Mamore Tenis Clube from its individual Cittamobi page after verifying all 32 ordered stops. The two consecutive Rua General de Divisão Pedro Rodrigues da Silva entries and the two consecutive Estrada Velha de Itapevi, 4906 entries were preserved exactly. The 2026-11-19 timetable shows '-' for every day, so no operating hours or headways were inferred.",
+      "2026-11-30 timetable refresh: T247 Tamboré and Jd. Líbano tables dated 2026-11-21; T254 Pq. Imperial via Ter. Barueri (Mackenzie) and Jd. Líbano via Zélia dated 2026-11-21; T254 Pq. Imperial via Mackenzie and Jd. Líbano via Mackenzie (Campos Sales) dated 2026-11-29. All headways are average published intervals, not exact passage times at stops."
     ],
     "operators": [
       "Benfica Municipal - Barueri",
       "Ralip Municipal Barueri"
     ],
-    "lastCheckedAt": "2026-11-23",
+    "lastCheckedAt": "2026-11-30",
     "indexPages": [
       "https://linhas.cittamobi.com.br/linhas/estado/sao-paulo/barueri",
       "https://linhas.cittamobi.com.br/linhas/estado/sao-paulo/barueri?page=2"
     ],
     "lastTimetableAuditAt": "2026-11-23",
-    "lastIndexCheckedAt": "2026-11-23",
-    "lastTargetedRouteAuditAt": "2026-11-23"
+    "lastIndexCheckedAt": "2026-11-30",
+    "lastTargetedRouteAuditAt": "2026-11-30"
   },
   "routes": [
     {
@@ -2931,12 +2932,47 @@
         "R. Belém, 98 - Votupoca, Barueri - SP, Brasil",
         "Tv. Porto Velho, 218 - Jardim do Líbano, Barueri - SP, 06448-150, Brasil"
       ],
-      "observedAt": "2026-11-14",
+      "observedAt": "2026-11-30",
       "integrationStatus": "catalog-only-needs-verified-stop-coordinates",
       "sourceUrls": [
         "https://linhas.cittamobi.com.br/maps/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Jd.LibanoviaZelia.-3de627a292e3.pdf",
         "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Jd.LibanoviaZelia.-3de627a292e3"
-      ]
+      ],
+      "timetableObservedAt": "2026-11-21",
+      "timetable": {
+        "sourcePrecision": "published operating window and average headway by weekday",
+        "observedAt": "2026-11-21",
+        "days": {
+          "sunday": {
+            "operatingWindow": "00:33-23:17",
+            "averageHeadwayMinutes": 64
+          },
+          "monday": {
+            "operatingWindow": "05:49-23:57",
+            "averageHeadwayMinutes": 32
+          },
+          "tuesday": {
+            "operatingWindow": "05:49-23:57",
+            "averageHeadwayMinutes": 32
+          },
+          "wednesday": {
+            "operatingWindow": "05:49-23:57",
+            "averageHeadwayMinutes": 32
+          },
+          "thursday": {
+            "operatingWindow": "05:49-23:57",
+            "averageHeadwayMinutes": 32
+          },
+          "friday": {
+            "operatingWindow": "05:49-23:57",
+            "averageHeadwayMinutes": 32
+          },
+          "saturday": {
+            "operatingWindow": "00:13-23:57",
+            "averageHeadwayMinutes": 49
+          }
+        }
+      }
     },
     {
       "routeId": "BARUERI-A111-9f856c14ef38",
@@ -4604,7 +4640,7 @@
       "headsign": "Tamboré",
       "direction": "Tv. Porto Velho, 218 - Jardim do Líbano, Barueri - SP, 06448-150, Brasil para Alameda Inajá, 38-90 - Tamboré, Barueri - SP, 06460-055, Brasil",
       "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T247-Tambore-70b0985191f4",
-      "observedAt": "2026-11-14",
+      "observedAt": "2026-11-30",
       "integrationStatus": "catalog-only-needs-verified-stop-coordinates",
       "stops": [
         "Tv. Porto Velho, 218 - Jardim do Líbano, Barueri - SP, 06448-150, Brasil",
@@ -4661,7 +4697,42 @@
       ],
       "sourceUrls": [
         "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T247-Tambore-70b0985191f4"
-      ]
+      ],
+      "timetableObservedAt": "2026-11-21",
+      "timetable": {
+        "sourcePrecision": "published operating window and average headway by weekday",
+        "observedAt": "2026-11-21",
+        "days": {
+          "sunday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          },
+          "monday": {
+            "operatingWindow": "05:12-07:40",
+            "averageHeadwayMinutes": 37
+          },
+          "tuesday": {
+            "operatingWindow": "05:12-07:40",
+            "averageHeadwayMinutes": 37
+          },
+          "wednesday": {
+            "operatingWindow": "05:12-07:40",
+            "averageHeadwayMinutes": 37
+          },
+          "thursday": {
+            "operatingWindow": "05:12-07:40",
+            "averageHeadwayMinutes": 37
+          },
+          "friday": {
+            "operatingWindow": "05:12-07:40",
+            "averageHeadwayMinutes": 29
+          },
+          "saturday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          }
+        }
+      }
     },
     {
       "routeId": "BARUERI-T247-a7bbbe47e8de",
@@ -4670,7 +4741,7 @@
       "headsign": "Jd. Líbano",
       "direction": "Alameda Inajá, 38-90 - Tamboré, Barueri - SP, 06460-055, Brasil para Tv. Porto Velho, 218 - Jardim do Líbano, Barueri - SP, 06448-150, Brasil",
       "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T247-Jd.Libano-a7bbbe47e8de",
-      "observedAt": "2026-11-14",
+      "observedAt": "2026-11-30",
       "integrationStatus": "catalog-only-needs-verified-stop-coordinates",
       "stops": [
         "Alameda Inajá, 38-90 - Tamboré, Barueri - SP, 06460-055, Brasil",
@@ -4723,7 +4794,42 @@
       ],
       "sourceUrls": [
         "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T247-Jd.Libano-a7bbbe47e8de"
-      ]
+      ],
+      "timetableObservedAt": "2026-11-21",
+      "timetable": {
+        "sourcePrecision": "published operating window and average headway by weekday",
+        "observedAt": "2026-11-21",
+        "days": {
+          "sunday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          },
+          "monday": {
+            "operatingWindow": "15:58-18:50",
+            "averageHeadwayMinutes": 43
+          },
+          "tuesday": {
+            "operatingWindow": "15:58-18:50",
+            "averageHeadwayMinutes": 43
+          },
+          "wednesday": {
+            "operatingWindow": "15:58-18:50",
+            "averageHeadwayMinutes": 43
+          },
+          "thursday": {
+            "operatingWindow": "15:58-18:50",
+            "averageHeadwayMinutes": 43
+          },
+          "friday": {
+            "operatingWindow": "15:58-18:50",
+            "averageHeadwayMinutes": 43
+          },
+          "saturday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          }
+        }
+      }
     },
     {
       "routeId": "BARUERI-T250-b3cb18fb11dd",
@@ -5269,7 +5375,7 @@
       "headsign": "Pq. Imperial via Ter. Barueri ( Mackenzie )",
       "direction": "Tv. Porto Velho, 218 - Jardim do Líbano, Barueri - SP, 06448-150, Brasil para R. Yogiro Fugita, 75 - Centro, Barueri - SP, 06401-010, Brasil",
       "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Pq.ImperialviaTer.BarueriMackenzie-cec1d88ef69c",
-      "observedAt": "2026-11-14",
+      "observedAt": "2026-11-30",
       "integrationStatus": "catalog-only-needs-verified-stop-coordinates",
       "stops": [
         "Tv. Porto Velho, 218 - Jardim do Líbano, Barueri - SP, 06448-150, Brasil",
@@ -5310,7 +5416,42 @@
       ],
       "sourceUrls": [
         "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Pq.ImperialviaTer.BarueriMackenzie-cec1d88ef69c"
-      ]
+      ],
+      "timetableObservedAt": "2026-11-21",
+      "timetable": {
+        "sourcePrecision": "published operating window and average headway by weekday",
+        "observedAt": "2026-11-21",
+        "days": {
+          "sunday": {
+            "operatingWindow": "04:25-22:45",
+            "averageHeadwayMinutes": 50
+          },
+          "monday": {
+            "operatingWindow": "04:00-23:30",
+            "averageHeadwayMinutes": 30
+          },
+          "tuesday": {
+            "operatingWindow": "04:00-23:30",
+            "averageHeadwayMinutes": 29
+          },
+          "wednesday": {
+            "operatingWindow": "04:00-23:30",
+            "averageHeadwayMinutes": 29
+          },
+          "thursday": {
+            "operatingWindow": "04:00-23:30",
+            "averageHeadwayMinutes": 29
+          },
+          "friday": {
+            "operatingWindow": "04:00-23:30",
+            "averageHeadwayMinutes": 29
+          },
+          "saturday": {
+            "operatingWindow": "04:30-23:45",
+            "averageHeadwayMinutes": 36
+          }
+        }
+      }
     },
     {
       "routeId": "BARUERI-T254-37795e4c342e",
@@ -5319,7 +5460,7 @@
       "headsign": "Jd. Líbano via Mackenzie (Campos Sales)",
       "direction": "Terminal Rodoviário Gumercindo Modesto de Farias, 1340 - Parque Imperial, Barueri - SP, 02675-031, Brasil para Rua Campos Sales 118, Centro, Barueri - São Paulo, 06401-000, Brasil",
       "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Jd.LibanoviaMackenzieCamposSales-37795e4c342e",
-      "observedAt": "2026-11-14",
+      "observedAt": "2026-11-30",
       "integrationStatus": "catalog-only-needs-verified-stop-coordinates",
       "stops": [
         "Terminal Rodoviário Gumercindo Modesto de Farias, 1340 - Parque Imperial, Barueri - SP, 02675-031, Brasil",
@@ -5376,7 +5517,42 @@
       ],
       "sourceUrls": [
         "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Jd.LibanoviaMackenzieCamposSales-37795e4c342e"
-      ]
+      ],
+      "timetableObservedAt": "2026-11-29",
+      "timetable": {
+        "sourcePrecision": "published operating window and average headway by weekday",
+        "observedAt": "2026-11-29",
+        "days": {
+          "sunday": {
+            "operatingWindow": "04:40-23:30",
+            "averageHeadwayMinutes": 53
+          },
+          "monday": {
+            "operatingWindow": "04:50-23:50",
+            "averageHeadwayMinutes": 33
+          },
+          "tuesday": {
+            "operatingWindow": "04:50-23:50",
+            "averageHeadwayMinutes": 33
+          },
+          "wednesday": {
+            "operatingWindow": "04:50-23:50",
+            "averageHeadwayMinutes": 33
+          },
+          "thursday": {
+            "operatingWindow": "04:50-23:50",
+            "averageHeadwayMinutes": 33
+          },
+          "friday": {
+            "operatingWindow": "04:50-23:50",
+            "averageHeadwayMinutes": 33
+          },
+          "saturday": {
+            "operatingWindow": "04:55-23:50",
+            "averageHeadwayMinutes": 39
+          }
+        }
+      }
     },
     {
       "routeId": "BARUERI-T254-8aa55a330b12",
@@ -5385,7 +5561,7 @@
       "headsign": "Pq. Imperial via Mackenzie",
       "direction": "R. Yogiro Fugita, 75 - Centro, Barueri - SP, 06401-010, Brasil para Terminal Rodoviário Gumercindo Modesto de Farias, 1340 - Parque Imperial, Barueri - SP, 02675-031, Brasil",
       "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Pq.ImperialviaMackenzie-8aa55a330b12",
-      "observedAt": "2026-11-14",
+      "observedAt": "2026-11-30",
       "integrationStatus": "catalog-only-needs-verified-stop-coordinates",
       "stops": [
         "R. Yogiro Fugita, 75 - Centro, Barueri - SP, 06401-010, Brasil",
@@ -5451,7 +5627,42 @@
       ],
       "sourceUrls": [
         "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Pq.ImperialviaMackenzie-8aa55a330b12"
-      ]
+      ],
+      "timetableObservedAt": "2026-11-29",
+      "timetable": {
+        "sourcePrecision": "published operating window and average headway by weekday",
+        "observedAt": "2026-11-29",
+        "days": {
+          "sunday": {
+            "operatingWindow": "00:13-23:13",
+            "averageHeadwayMinutes": 60
+          },
+          "monday": {
+            "operatingWindow": "04:32-23:22",
+            "averageHeadwayMinutes": 29
+          },
+          "tuesday": {
+            "operatingWindow": "04:55-23:22",
+            "averageHeadwayMinutes": 29
+          },
+          "wednesday": {
+            "operatingWindow": "04:32-23:22",
+            "averageHeadwayMinutes": 28
+          },
+          "thursday": {
+            "operatingWindow": "04:32-23:22",
+            "averageHeadwayMinutes": 28
+          },
+          "friday": {
+            "operatingWindow": "04:32-23:22",
+            "averageHeadwayMinutes": 28
+          },
+          "saturday": {
+            "operatingWindow": "05:03-23:38",
+            "averageHeadwayMinutes": 35
+          }
+        }
+      }
     },
     {
       "routeId": "BARUERI-T255-dc448c2233ca",
@@ -6713,6 +6924,88 @@
       "sourceUrls": [
         "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-A212-JardimGabriela-7d52f78af714"
       ]
+    },
+    {
+      "routeId": "BARUERI-T245-ea588ede0e36",
+      "lineCode": "T245",
+      "operator": "Benfica Municipal - Barueri",
+      "headsign": "Vale do Sol / Mamore Tenis Clube",
+      "direction": "Alameda Mamoré, 302-440 - Alphaville Industrial, Barueri - SP, Brasil para R. Mississipi, 450-470 - Vale do Sol, Barueri - SP, Brasil",
+      "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T245-ValedoSolMamoreTenisClube-ea588ede0e36",
+      "observedAt": "2026-11-30",
+      "integrationStatus": "catalog-only-needs-verified-stop-coordinates",
+      "stops": [
+        "Alameda Mamoré, 302-440 - Alphaville Industrial, Barueri - SP, Brasil",
+        "Alameda Mamoré, 700-720 - Alphaville Industrial, Barueri - SP, 06454-040, Brasil",
+        "Alameda Purús, 574-924 - Alphaville Industrial, Barueri - SP, 06454-030, Brasil",
+        "Alameda Purús, 294-466 - Alphaville Industrial, Barueri - SP, Brasil",
+        "Alameda Araguaia, 550 - Alphaville Industrial, Barueri - SP, Brasil",
+        "Avenida Juruá, 44",
+        "Avenida Juruá, 214",
+        "Avenida Juruá, 548",
+        "Avenida Juruá, 820",
+        "Rua General de Divisão Pedro Rodrigues da Silva",
+        "Rua General de Divisão Pedro Rodrigues da Silva",
+        "Avenida Bariloche, 247-249 - Jardim Maria Helena, Carapicuíba - SP, Brasil",
+        "Avenida Bariloche, 85-89 - Jardim Maria Helena, Barueri - SP, Brasil",
+        "Av. José Dias da Silva 913 - Jardim Maria Helena Barueri - SP 06443-001 Brasil",
+        "Estrada dos Pinheiros, 172",
+        "Estrada dos Pinheiros, 432",
+        "Estr. dos Pinheiros 600 - Parque Viana Barueri - SP 06449-000 Brasil",
+        "Estrada dos Pinheiros, 814",
+        "Estrada dos Pinheiros, 1078",
+        "Estrada dos Pinheiros, 1350",
+        "Estrada dos Pinheiros, 1702",
+        "Estrada dos Pinheiros, 1843",
+        "Estrada dos Pinheiros, 1990",
+        "Av. Cidade de Sorocaba, 205",
+        "Estr. Velha de Itapevi, 4672 - Vila Militar, Barueri - SP, Brasil",
+        "Estrada Velha de Itapevi, 4906",
+        "Estrada Velha de Itapevi, 4906",
+        "R. Tâmisa, 275 - Vale do Sol, Barueri - SP, Brasil",
+        "Rua Tâmisa, 442",
+        "R. Mississipi, 74 - Vale do Sol, Barueri - SP, Brasil",
+        "R. Mississipi, 138-228 - Vale do Sol, Barueri - SP, Brasil",
+        "R. Mississipi, 450-470 - Vale do Sol, Barueri - SP, Brasil"
+      ],
+      "sourceUrls": [
+        "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T245-ValedoSolMamoreTenisClube-ea588ede0e36"
+      ],
+      "timetableObservedAt": "2026-11-19",
+      "timetable": {
+        "sourcePrecision": "the published table displays '-' for every day; no operating window or average headway is published",
+        "observedAt": "2026-11-19",
+        "days": {
+          "sunday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          },
+          "monday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          },
+          "tuesday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          },
+          "wednesday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          },
+          "thursday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          },
+          "friday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          },
+          "saturday": {
+            "operatingWindow": null,
+            "averageHeadwayMinutes": null
+          }
+        }
+      }
     }
   ]
 }
