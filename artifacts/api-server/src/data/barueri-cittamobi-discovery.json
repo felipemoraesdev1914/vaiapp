@@ -2553,9 +2553,6 @@
       "Cittamobi lists four A267 direction cards under Benfica Municipal - Barueri.",
       "A267 is absent from the current BB operator index and from the Prefeitura terminal tables.",
       "Do not classify A267 as confirmed municipal or intermunicipal until an official operator or Prefeitura source corroborates it."
-    ],
-    "notes": [
-      "Rechecked 2026-11-30: the official Prefeitura terminal tables still list the same 42 distinct municipal codes. The current operator indexes independently corroborate the seven Cittamobi codes absent from those terminal tables; A267 remains unverified because it is absent from both operator indexes and the Prefeitura tables."
     ]
   },
   "directionalCoverageAudit": {
