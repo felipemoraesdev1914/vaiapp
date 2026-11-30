@@ -5,13 +5,12 @@
   "city": "Barueri",
   "state": "SP",
   "country": "BR",
-  "observedAt": "2026-11-23",
+  "observedAt": "2026-11-30",
   "source": {
     "name": "Cittamobi public municipal line pages",
     "indexPages": [
       "https://linhas.cittamobi.com.br/linhas/estado/sao-paulo/barueri",
-      "https://linhas.cittamobi.com.br/linhas/estado/sao-paulo/barueri?page=2",
-      "https://linhas.cittamobi.com.br/linhas/estado/sao-paulo/barueri?page=3"
+      "https://linhas.cittamobi.com.br/linhas/estado/sao-paulo/barueri?page=2"
     ],
     "notes": [
       "Each entry is a direction-specific public line page, not a route inferred from the line code alone.",
@@ -29,17 +28,21 @@
       "2026-11-23 new code candidate A267: four Cittamobi pages are labelled Benfica Municipal - Barueri, but A267 is absent from the current BB Barueri operator index and Prefeitura terminal tables. Keep A267 outside the confirmed municipalLineCodes and routing-ready catalog pending official classification.",
       "2026-11-23: A212 Jardim Gabriela is now included in the main catalog after transcription of all 49 ordered stops from its individual Cittamobi page. Its 2026-11-19 timetable table contains no published times or frequencies.",
       "2026-11-23 operator-index cross-check: the official BB/Benfica Barueri page lists A212 (Terminal Barueri / Jardim Gabriela) and A553 (Rua Braz Cubas / Terminal Pq. Imperial) among its Barueri lines. A553 is now classified as a confirmed municipal operator-index discovery, but remains incomplete because its individual itinerary is unavailable.",
-      "2026-11-23 targeted audit of BBTT/Cittamobi: T154 (both directions), T256 (current Terminal Barueri and Complexo Empresarial directions), T131 Term. Barueri and T412 Jd. Belval were confirmed already present in catalog. Their timetable metadata was refreshed where current individual-page evidence dated 2026-11-21 was available. T242 Terminal Barueri's 39-stop list was reconciled to the current individual Cittamobi page; repeated stop at Estrada Municipal Antônio João preserved. No new IDs added."
+      "2026-11-23 targeted audit of BBTT/Cittamobi: T154 (both directions), T256 (current Terminal Barueri and Complexo Empresarial directions), T131 Term. Barueri and T412 Jd. Belval were confirmed already present in catalog. Their timetable metadata was refreshed where current individual-page evidence dated 2026-11-21 was available. T242 Terminal Barueri's 39-stop list was reconciled to the current individual Cittamobi page; repeated stop at Estrada Municipal Antônio João preserved. No new IDs added.",
+      "2026-11-30 index recheck: the current Cittamobi Barueri index footer reports page 1 of 2 and page 2 of 2; page=3 is no longer accessible. The current municipal index is therefore tracked as the two live pages only. This supersedes the older three-page note and its 150-card count; current rendered cards were re-enumerated as 113 municipal-labelled directions (54 on page 1 and 59 on page 2).",
+      "2026-11-30 operator cross-check: BB's Barueri index continues to list its municipal lines including A553; the A553 linked itinerary still returns HTTP 404. RALIP's municipal Barueri index lists A112, A161-A170 variants, A174, A215, A216C1/C2, A631, T172, T173, T651 and T652; its 463TRO appears separately under metropolitan lines and is excluded.",
+      "2026-11-30: T245 Vale do Sol / Mamore Tenis Clube (32 stops) was fully transcribed from its current individual Cittamobi page and moved from pendingDirections into the main catalog inventory. The published timetable dated 2026-11-19 contains '-' on all days; no service hours or headway were inferred.",
+      "2026-11-30 timetable revalidation: refreshed all four T254 directions and both T247 directions from their individual Cittamobi pages. T254 schedules are dated 2026-11-21 or 2026-11-29; T247 schedules are dated 2026-11-21. The 2026-11-29 T254 pages are the freshest timetable tables found in this run."
     ],
-    "lastCheckedAt": "2026-11-23",
-    "lastOperatorIndexAuditAt": "2026-11-23",
+    "lastCheckedAt": "2026-11-30",
+    "lastOperatorIndexAuditAt": "2026-11-30",
     "operatorIndexPages": [
       "https://bburbano.com.br/barueri/",
       "https://ralip.com.br/horarios-e-itinerarios/"
     ],
-    "lastDirectionalCoverageAuditAt": "2026-11-23",
-    "lastIndexCheckedAt": "2026-11-23",
-    "lastTargetedRouteAuditAt": "2026-11-23"
+    "lastDirectionalCoverageAuditAt": "2026-11-30",
+    "lastIndexCheckedAt": "2026-11-30",
+    "lastTargetedRouteAuditAt": "2026-11-30"
   },
   "routes": [
     {
@@ -1730,14 +1733,30 @@
       "timetableObservedAt": "2026-11-19",
       "timetableStatus": "Published table lists weekdays, Saturday and Sunday, but all time and frequency cells are '-' (not informed); no times added.",
       "integrationStatus": "stop-list-transcribed-coordinates-pending"
+    },
+    {
+      "routeId": "BARUERI-T245-ea588ede0e36",
+      "lineCode": "T245",
+      "operator": "Benfica Municipal - Barueri",
+      "headsign": "Vale do Sol / Mamore Tenis Clube",
+      "direction": "Alameda Mamoré, 302-440 - Alphaville Industrial, Barueri - SP, Brasil para R. Mississipi, 450-470 - Vale do Sol, Barueri - SP, Brasil",
+      "stopCount": 32,
+      "catalogStopCount": 32,
+      "itineraryComplete": true,
+      "coordinatesAvailable": false,
+      "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T245-ValedoSolMamoreTenisClube-ea588ede0e36",
+      "lastCheckedAt": "2026-11-30",
+      "timetableObservedAt": "2026-11-19",
+      "timetableStatus": "published table displays '-' for all seven days; no operating window or headway published",
+      "integrationStatus": "catalog-only-needs-verified-stop-coordinates"
     }
   ],
   "catalogCounts": {
     "municipalLineCodes": 49,
-    "directionPagesInCittamobiIndex": 150,
+    "directionPagesInCittamobiIndex": 113,
     "sourceOnlyDirections": 2,
-    "catalogDirections": 119,
-    "stopRecords": 3689,
+    "catalogDirections": 120,
+    "stopRecords": 3721,
     "directionsWithVerifiedCoordinates": 0,
     "unverifiedMunicipalCandidates": 1,
     "pendingIndexDirections": 32
@@ -2212,29 +2231,6 @@
       ]
     },
     {
-      "candidateId": "BARUERI-T245-ea588ede0e36",
-      "lineCode": "T245",
-      "operator": "Benfica Municipal - Barueri",
-      "operatorLabel": "Benfica Municipal - Barueri",
-      "headsign": "Vale do Sol / Mamore Tenis Clube",
-      "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T245-ValedoSolMamoreTenisClube-ea588ede0e36",
-      "observedAt": "2026-11-23",
-      "discoveryStatus": "indexed-direction-needs-full-stop-transcription",
-      "cittamobiIndexStatus": "listed-on-current-three-page-index",
-      "prefeituraStatus": "see current terminal-table cross-check; absence is not proof of cancellation",
-      "individualPageStatus": "HTTP 200; page reports 32 stops; complete ordered list not yet transcribed",
-      "itineraryStatus": "page reports 32 stops; full ordered list not yet transcribed into the main route catalog",
-      "timetableStatus": "not promoted; timetable freshness and precision still require individual revalidation",
-      "stopCount": 32,
-      "coordinatesAvailable": false,
-      "routingReady": false,
-      "notes": [
-        "Preserve this direction separately; do not add it to the main route catalog until its complete ordered stop list is verified from the individual page or map PDF."
-      ],
-      "origin": "Alameda Mamoré, 302-440 - Alphaville Industrial, Barueri - SP",
-      "destination": "R. Mississipi, 450-470 - Vale do Sol, Barueri - SP"
-    },
-    {
       "candidateId": "BARUERI-T245-68aba6c5717f",
       "lineCode": "T245",
       "operator": "Benfica Municipal - Barueri",
@@ -2495,7 +2491,7 @@
   ],
   "prefeituraCrossCheck": {
     "sourceUrl": "https://portal.barueri.sp.gov.br/cidadao/transporte/transporte",
-    "observedAt": "2026-11-23",
+    "observedAt": "2026-11-30",
     "municipalCodesListedInCurrentTerminalTables": [
       "A111",
       "A112",
@@ -2549,7 +2545,7 @@
       "T651",
       "T652"
     ],
-    "note": "The Prefeitura page lists lines by terminal, not as an exhaustive citywide register. Absence from these terminal tables is a discrepancy to review, not proof that a Cittamobi/municipal-operator line is intermunicipal or inactive. The same page names BB Transporte e Turismo LTDA and RALIP Transportes Rodoviários LTDA as municipal concessionaires.",
+    "note": "The Prefeitura page lists municipal lines by terminal, not as an exhaustive citywide register. Absence from a terminal table is a discrepancy to review, not proof that a Cittamobi/operator-index line is intermunicipal or inactive. The current BB and RALIP municipal operator indexes corroborate A162, A216C1, A631, T249, T253VP1, T651 and T652 despite their absence from the current Prefeitura terminal tables. The Prefeitura page identifies BB Transporte e Turismo LTDA and RALIP Transportes Rodoviários LTDA as municipal concessionaires.",
     "unverifiedMunicipalClassificationCandidates": [
       "A267"
     ],
@@ -2557,10 +2553,13 @@
       "Cittamobi lists four A267 direction cards under Benfica Municipal - Barueri.",
       "A267 is absent from the current BB operator index and from the Prefeitura terminal tables.",
       "Do not classify A267 as confirmed municipal or intermunicipal until an official operator or Prefeitura source corroborates it."
+    ],
+    "notes": [
+      "Rechecked 2026-11-30: the official Prefeitura terminal tables still list the same 42 distinct municipal codes. The current operator indexes independently corroborate the seven Cittamobi codes absent from those terminal tables; A267 remains unverified because it is absent from both operator indexes and the Prefeitura tables."
     ]
   },
   "directionalCoverageAudit": {
-    "observedAt": "2026-11-23",
+    "observedAt": "2026-11-30",
     "singlePublishedDirectionLineCodes": [
       "A162",
       "A164C1",
@@ -2669,7 +2668,8 @@
       "A164C1/A164C2 are circular variants. A165C1/A165C2 and A166C1/A166C2 are separately coded variants and must not be merged into a synthetic reverse.",
       "Rechecked 2026-11-23 against the current two-page Cittamobi index and the current BB/RALIP operator indexes: the same 11 line codes still have only one separately indexed direction. No reverse direction was synthesized.",
       "Re-audited 2026-11-23 against all three index pages: A174, A217 and T652 now have additional separately indexed direction cards, some stale or inaccessible, so they are no longer counted as single-published-direction codes.",
-      "Current single-page codes are A162, A164C1, A164C2, A165C1, A165C2, A166C1, A166C2 and T249. Circular codes remain variants, not synthetic reverse routes."
+      "Current single-page codes are A162, A164C1, A164C2, A165C1, A165C2, A166C1, A166C2 and T249. Circular codes remain variants, not synthetic reverse routes.",
+      "Rechecked 2026-11-30 against the two live Cittamobi index pages and the current BB/RALIP indexes. No additional return direction was synthesized; current index pagination is two pages, with the former page=3 URL no longer accessible."
     ]
   }
 }
