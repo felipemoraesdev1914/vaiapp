@@ -178,7 +178,9 @@
       "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-RalipMunicipalBarueri-T651-EngenhoNovo-ae57de88d7d8",
       "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T256-Pq.Ecologico-5640b53f6b5a",
       "https://bburbano.com.br/barueri/",
-      "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T242-TerminalBarueri-b3d8ce2db46e"
+      "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T242-TerminalBarueri-b3d8ce2db46e",
+      "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-Benfica-Municipal-Barueri-T254-Jd-Libano-via-Mackenzie-Campos-Sales-37795e4c342e",
+      "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-Benfica-Municipal-Barueri-T254-Pq-Imperial-via-Ter-Barueri-Mackenzie-cec1d88ef69c"
     ],
     "observedAt": "2026-11-30",
     "notes": [
@@ -225,20 +227,21 @@
       "2026-11-23: cross-checked Benfica/BBTT's official Barueri municipal line index. It lists A212 as Terminal Barueri / Jardim Gabriela, corroborating the municipal operator classification and the two separately published A212 directions. The operator index is a line inventory, not a stop-by-stop itinerary source.",
       "2026-11-23 targeted audit: refreshed T154, T256, T131 and T412 timetable observations from individual Cittamobi pages/search summaries dated 2026-11-21. Reconciled T242 Terminal Barueri's ordered stop list against its individual page (39 stops; duplicate Estrada Municipal Antônio João stop retained) and recorded its 2026-11-21 timetable. No new direction IDs were found in this audit; these routes already existed.",
       "2026-11-30: added T245 Vale do Sol / Mamore Tenis Clube from its individual Cittamobi page after verifying all 32 ordered stops. The two consecutive Rua General de Divisão Pedro Rodrigues da Silva entries and the two consecutive Estrada Velha de Itapevi, 4906 entries were preserved exactly. The 2026-11-19 timetable shows '-' for every day, so no operating hours or headways were inferred.",
-      "2026-11-30 timetable refresh: T247 Tamboré and Jd. Líbano tables dated 2026-11-21; T254 Pq. Imperial via Ter. Barueri (Mackenzie) and Jd. Líbano via Zélia dated 2026-11-21; T254 Pq. Imperial via Mackenzie and Jd. Líbano via Mackenzie (Campos Sales) dated 2026-11-29. All headways are average published intervals, not exact passage times at stops."
+      "2026-11-30 timetable refresh: T247 Tamboré and Jd. Líbano tables dated 2026-11-21; T254 Pq. Imperial via Ter. Barueri (Mackenzie) and Jd. Líbano via Zélia dated 2026-11-21; T254 Pq. Imperial via Mackenzie and Jd. Líbano via Mackenzie (Campos Sales) dated 2026-11-29. All headways are average published intervals, not exact passage times at stops.",
+      "2026-12-07 audit: rechecked current Cittamobi Barueri index (2 pages), Benfica Municipal operator index, and Prefeitura transport tables. All four T254 directions already had unique route IDs. Refreshed T254 Jd. Líbano via Mackenzie (Campos Sales) to the current 51-stop individual-page transcription and timetable dated 2026-12-07; duplicate Alameda Caiapós 861 preserved. Refreshed T254 Pq. Imperial via Terminal Barueri (Mackenzie) timetable dated 2026-12-06. No new route IDs added in this audit."
     ],
     "operators": [
       "Benfica Municipal - Barueri",
       "Ralip Municipal Barueri"
     ],
-    "lastCheckedAt": "2026-11-30",
+    "lastCheckedAt": "2026-12-07",
     "indexPages": [
       "https://linhas.cittamobi.com.br/linhas/estado/sao-paulo/barueri",
       "https://linhas.cittamobi.com.br/linhas/estado/sao-paulo/barueri?page=2"
     ],
     "lastTimetableAuditAt": "2026-11-23",
     "lastIndexCheckedAt": "2026-11-30",
-    "lastTargetedRouteAuditAt": "2026-11-30"
+    "lastTargetedRouteAuditAt": "2026-12-07"
   },
   "routes": [
     {
@@ -5375,7 +5378,7 @@
       "headsign": "Pq. Imperial via Ter. Barueri ( Mackenzie )",
       "direction": "Tv. Porto Velho, 218 - Jardim do Líbano, Barueri - SP, 06448-150, Brasil para R. Yogiro Fugita, 75 - Centro, Barueri - SP, 06401-010, Brasil",
       "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Pq.ImperialviaTer.BarueriMackenzie-cec1d88ef69c",
-      "observedAt": "2026-11-30",
+      "observedAt": "2026-12-06",
       "integrationStatus": "catalog-only-needs-verified-stop-coordinates",
       "stops": [
         "Tv. Porto Velho, 218 - Jardim do Líbano, Barueri - SP, 06448-150, Brasil",
@@ -5417,10 +5420,10 @@
       "sourceUrls": [
         "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Pq.ImperialviaTer.BarueriMackenzie-cec1d88ef69c"
       ],
-      "timetableObservedAt": "2026-11-21",
+      "timetableObservedAt": "2026-12-06",
       "timetable": {
         "sourcePrecision": "published operating window and average headway by weekday",
-        "observedAt": "2026-11-21",
+        "observedAt": "2026-12-06",
         "days": {
           "sunday": {
             "operatingWindow": "04:25-22:45",
@@ -5428,7 +5431,7 @@
           },
           "monday": {
             "operatingWindow": "04:00-23:30",
-            "averageHeadwayMinutes": 30
+            "averageHeadwayMinutes": 29
           },
           "tuesday": {
             "operatingWindow": "04:00-23:30",
@@ -5460,7 +5463,7 @@
       "headsign": "Jd. Líbano via Mackenzie (Campos Sales)",
       "direction": "Terminal Rodoviário Gumercindo Modesto de Farias, 1340 - Parque Imperial, Barueri - SP, 02675-031, Brasil para Rua Campos Sales 118, Centro, Barueri - São Paulo, 06401-000, Brasil",
       "sourceUrl": "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Jd.LibanoviaMackenzieCamposSales-37795e4c342e",
-      "observedAt": "2026-11-30",
+      "observedAt": "2026-12-07",
       "integrationStatus": "catalog-only-needs-verified-stop-coordinates",
       "stops": [
         "Terminal Rodoviário Gumercindo Modesto de Farias, 1340 - Parque Imperial, Barueri - SP, 02675-031, Brasil",
@@ -5471,12 +5474,12 @@
         "R. Adoniran Barbosa, 219 - Parque Imperial, Barueri - SP, Brasil",
         "R. Adoniran Barbosa, 56 - Parque Imperial, Barueri - SP, 06462-000, Brasil",
         "R. Martins Fontes, 117-203 - Parque Imperial, Barueri - SP, Brasil",
-        "Rua Duarte da Costa, 1009",
+        "Rua Duarte da Costa, 1023",
         "Rua Duarte da Costa, 845",
         "Rua Duarte da Costa, 687",
-        "R. Duarte da Costa, 394",
+        "Rua Duarte da Costa, 321",
         "R. Duarte da Costa 269 - Parque Imperial Barueri - SP 06462-120 Brasil",
-        "Rua Chico Mendes, 811",
+        "R. Chico Mendes, 899",
         "R. Chico Mendes, 591",
         "Rua João Rodrigues Nunes, 995",
         "Rua João Rodrigues Nunes, 426",
@@ -5508,7 +5511,7 @@
         "Avenida Doutor Dib Sauaia Neto, 3467",
         "R. Ceará, 225 - Alphaville Empresarial, Barueri - SP, 06465-120, Brasil",
         "R. Bahia, 1",
-        "Alameda Rio Negro, 350 - Alphaville Industrial, Barueri - SP, Brasil",
+        "Alameda Rio Negro, 300 - Alphaville Industrial, Barueri - SP, Brasil",
         "Alameda Rio Negro, 313",
         "Rodovia Castelo Branco, 1377",
         "Estrada dos Romeiros, 2",
@@ -5518,14 +5521,14 @@
       "sourceUrls": [
         "https://linhas.cittamobi.com.br/linha/transporte_publico-Barueri-BenficaMunicipal-Barueri-T254-Jd.LibanoviaMackenzieCamposSales-37795e4c342e"
       ],
-      "timetableObservedAt": "2026-11-29",
+      "timetableObservedAt": "2026-12-07",
       "timetable": {
         "sourcePrecision": "published operating window and average headway by weekday",
-        "observedAt": "2026-11-29",
+        "observedAt": "2026-12-07",
         "days": {
           "sunday": {
             "operatingWindow": "04:40-23:30",
-            "averageHeadwayMinutes": 53
+            "averageHeadwayMinutes": 59
           },
           "monday": {
             "operatingWindow": "04:50-23:50",
@@ -5533,7 +5536,7 @@
           },
           "tuesday": {
             "operatingWindow": "04:50-23:50",
-            "averageHeadwayMinutes": 33
+            "averageHeadwayMinutes": 34
           },
           "wednesday": {
             "operatingWindow": "04:50-23:50",
