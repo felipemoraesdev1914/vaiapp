@@ -5,7 +5,7 @@
   "city": "Barueri",
   "state": "SP",
   "country": "BR",
-  "observedAt": "2026-11-30",
+  "observedAt": "2026-12-07",
   "source": {
     "name": "Cittamobi public municipal line pages",
     "indexPages": [
@@ -32,17 +32,19 @@
       "2026-11-30 index recheck: the current Cittamobi Barueri index footer reports page 1 of 2 and page 2 of 2; page=3 is no longer accessible. The current municipal index is therefore tracked as the two live pages only. This supersedes the older three-page note and its 150-card count; current rendered cards were re-enumerated as 113 municipal-labelled directions (54 on page 1 and 59 on page 2).",
       "2026-11-30 operator cross-check: BB's Barueri index continues to list its municipal lines including A553; the A553 linked itinerary still returns HTTP 404. RALIP's municipal Barueri index lists A112, A161-A170 variants, A174, A215, A216C1/C2, A631, T172, T173, T651 and T652; its 463TRO appears separately under metropolitan lines and is excluded.",
       "2026-11-30: T245 Vale do Sol / Mamore Tenis Clube (32 stops) was fully transcribed from its current individual Cittamobi page and moved from pendingDirections into the main catalog inventory. The published timetable dated 2026-11-19 contains '-' on all days; no service hours or headway were inferred.",
-      "2026-11-30 timetable revalidation: refreshed all four T254 directions and both T247 directions from their individual Cittamobi pages. T254 schedules are dated 2026-11-21 or 2026-11-29; T247 schedules are dated 2026-11-21. The 2026-11-29 T254 pages are the freshest timetable tables found in this run."
+      "2026-11-30 timetable revalidation: refreshed all four T254 directions and both T247 directions from their individual Cittamobi pages. T254 schedules are dated 2026-11-21 or 2026-11-29; T247 schedules are dated 2026-11-21. The 2026-11-29 T254 pages are the freshest timetable tables found in this run.",
+      "2026-12-07 audit: current Cittamobi city index is two pages; Benfica Municipal operator index lists T254 Jd. Líbano via Mackenzie (Campos Sales), Pq. Imperial via Ter. Barueri (Mackenzie), Pq. Imperial via Mackenzie and Jd. Líbano via Zélia. All four directions are already present in catalog; no new IDs. Updated 51-stop T254 Campos Sales direction and 2026-12-07 timetable; refreshed Pq. Imperial via Terminal timetable dated 2026-12-06. Prefeitura official transport page also lists T254 as municipal at Jardim Silveira and Jardim do Líbano terminals. A553 remains BBTT-index-confirmed but individual Cittamobi itinerary unavailable; do not add."
     ],
-    "lastCheckedAt": "2026-11-30",
-    "lastOperatorIndexAuditAt": "2026-11-30",
+    "lastCheckedAt": "2026-12-07",
+    "lastOperatorIndexAuditAt": "2026-12-07",
     "operatorIndexPages": [
       "https://bburbano.com.br/barueri/",
       "https://ralip.com.br/horarios-e-itinerarios/"
     ],
     "lastDirectionalCoverageAuditAt": "2026-11-30",
     "lastIndexCheckedAt": "2026-11-30",
-    "lastTargetedRouteAuditAt": "2026-11-30"
+    "lastTargetedRouteAuditAt": "2026-11-30",
+    "lastPrefeituraCrossCheckAt": "2026-12-07"
   },
   "routes": [
     {
